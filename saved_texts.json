@@ -1,0 +1,29 @@
+{
+  "texts": [
+    {
+      "hotkey": "shift+ctrl+w",
+      "text": "Это мой первый заранее сохраненный текст. Я могу использовать его для быстрых ответов или шаблонных фраз."
+    },
+    {
+      "hotkey": "shift+ctrl+e",
+      "text": "Здравствуйте! Спасибо за ваше обращение. Я сейчас с вами свяжусь."
+    },
+    {
+      "hotkey": "shift+ctrl+r",
+      "text": "Мой email: example@domain.com"
+    },
+    {
+      "hotkey": "shift+ctrl+t",
+      "text": "Дедлайн проекта: 25.12.2024"
+    },
+    {
+      "hotkey": "shift+ctrl+y",
+      "text": "С уважением, Ваше Имя"
+    },
+    {
+      "hotkey": "shift+ctrl+u",
+      "text": "Привет!!!"
+    }
+  ],
+  "quit_hotkey": "ctrl+alt+q"
+}
